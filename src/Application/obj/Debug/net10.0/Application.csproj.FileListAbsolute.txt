@@ -1,0 +1,17 @@
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/Application.csproj.AssemblyReference.cache
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/Application.AssemblyInfoInputs.cache
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/Application.AssemblyInfo.cs
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/Application.csproj.CoreCompileInputs.cache
+/Users/sam/Documents/PaymentProcessor/src/Application/bin/Debug/net10.0/Application.deps.json
+/Users/sam/Documents/PaymentProcessor/src/Application/bin/Debug/net10.0/Application.dll
+/Users/sam/Documents/PaymentProcessor/src/Application/bin/Debug/net10.0/Application.pdb
+/Users/sam/Documents/PaymentProcessor/src/Application/bin/Debug/net10.0/Domain.dll
+/Users/sam/Documents/PaymentProcessor/src/Application/bin/Debug/net10.0/SharedKernel.dll
+/Users/sam/Documents/PaymentProcessor/src/Application/bin/Debug/net10.0/Domain.pdb
+/Users/sam/Documents/PaymentProcessor/src/Application/bin/Debug/net10.0/SharedKernel.pdb
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/Applicat.44B5EDA2.Up2Date
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/Application.dll
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/refint/Application.dll
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/Application.pdb
+/Users/sam/Documents/PaymentProcessor/src/Application/obj/Debug/net10.0/ref/Application.dll

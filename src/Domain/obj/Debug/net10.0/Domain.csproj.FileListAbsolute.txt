@@ -1,0 +1,15 @@
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/Domain.csproj.AssemblyReference.cache
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/Domain.AssemblyInfoInputs.cache
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/Domain.AssemblyInfo.cs
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/Domain.csproj.CoreCompileInputs.cache
+/Users/sam/Documents/PaymentProcessor/src/Domain/bin/Debug/net10.0/Domain.deps.json
+/Users/sam/Documents/PaymentProcessor/src/Domain/bin/Debug/net10.0/Domain.dll
+/Users/sam/Documents/PaymentProcessor/src/Domain/bin/Debug/net10.0/Domain.pdb
+/Users/sam/Documents/PaymentProcessor/src/Domain/bin/Debug/net10.0/SharedKernel.dll
+/Users/sam/Documents/PaymentProcessor/src/Domain/bin/Debug/net10.0/SharedKernel.pdb
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/Domain.csproj.Up2Date
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/Domain.dll
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/refint/Domain.dll
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/Domain.pdb
+/Users/sam/Documents/PaymentProcessor/src/Domain/obj/Debug/net10.0/ref/Domain.dll

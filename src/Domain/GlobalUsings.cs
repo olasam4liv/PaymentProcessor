@@ -1,0 +1,11 @@
+global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+global using System.Threading;
+global using System.Text;
+global using Domain.BaseDtos;
+global using SharedKernel;
+global using Microsoft.AspNetCore.Identity;
+global using SharedKernel.DomainEvent;
+global using SharedKernel.Helper.Interfaces;
+global using FluentValidation;

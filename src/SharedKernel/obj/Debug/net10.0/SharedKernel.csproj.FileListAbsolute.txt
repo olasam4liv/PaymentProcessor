@@ -1,0 +1,12 @@
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/SharedKernel.csproj.AssemblyReference.cache
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/SharedKernel.AssemblyInfoInputs.cache
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/SharedKernel.AssemblyInfo.cs
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/SharedKernel.csproj.CoreCompileInputs.cache
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/bin/Debug/net10.0/SharedKernel.deps.json
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/bin/Debug/net10.0/SharedKernel.dll
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/bin/Debug/net10.0/SharedKernel.pdb
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/SharedKernel.dll
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/refint/SharedKernel.dll
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/SharedKernel.pdb
+/Users/sam/Documents/PaymentProcessor/src/SharedKernel/obj/Debug/net10.0/ref/SharedKernel.dll

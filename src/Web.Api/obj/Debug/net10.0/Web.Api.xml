@@ -1,0 +1,178 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Web.Api</name>
+    </assembly>
+    <members>
+        <member name="T:Web.Api.Endpoints.ApiClients.Profile.Profile">
+            <summary>
+            Retrieves the profile information for an API client.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.ApiClients.Register.RegisterApiClient">
+            <summary>
+            Registers a new API client and generates authentication credentials.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.ApiClients.Revoke.Revoke">
+            <summary>
+            Revokes an API client key and deactivates the associated client.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.ApiClients.Validate.Validate">
+            <summary>
+            Validates whether an API client key is active and usable.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.Users.Login">
+            <summary>
+            Authenticates a user and returns an authentication token.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.Users.Register">
+            <summary>
+            Maps the POST users/register endpoint to create a new user account.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Endpoints.Users.Register.MapEndpoint(Microsoft.AspNetCore.Routing.IEndpointRouteBuilder)">
+             <summary>
+             Registration payload containing user identity and password.
+             </summary>
+            public sealed record Request(string Email, string FirstName, string LastName, string Password);
+            <summary>
+            Registers the endpoint and returns 200 with a ResponseModel on success or 400 on failure.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.Users.GetById">
+            <summary>
+            Retrieves a specific user's information by ID.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.Users.RegisterV2">
+            <summary>
+            Maps the POST users/register endpoint for API v2 with enhanced response.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.Users.RegisterV2.Response">
+            <summary>
+            Response includes additional user information for v2.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Endpoints.Users.RegisterV2.Response.#ctor(System.Guid,System.String,System.String)">
+            <summary>
+            Response includes additional user information for v2.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Endpoints.Users.RegisterV2.MapEndpoint(Microsoft.AspNetCore.Routing.IEndpointRouteBuilder)">
+            <summary>
+            Registers the v2 endpoint with extended response information.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.Documentation.DocumentationEndpoints">
+            <summary>
+            Maps documentation endpoints for API response codes and integration guides.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.Encryption.Decrypt">
+            <summary>
+            Decrypts an encrypted string back to its original JSON payload.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Endpoints.Encryption.Encrypt">
+            <summary>
+            Encrypts a JSON payload using the provided client credentials.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Extensions.SecurityHeadersExtensions.UseSecurityHeaders(Microsoft.AspNetCore.Builder.IApplicationBuilder)">
+            <summary>
+            Security headers  middleware 
+            </summary>
+            <param name="app"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Web.Api.Filters.HangfireAuthorizationFilter">
+            <summary>
+            Basic auth protection for Hangfire dashboard using credentials from configuration.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Filters.HangfireAuthorizationFilter.#ctor(Microsoft.Extensions.Options.IOptions{SharedKernel.Helper.AppSettings})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Web.Api.Filters.HangfireAuthorizationFilter"/> class with the specified options.
+            </summary>
+            <param name="options">The options containing Hangfire settings.</param>
+        </member>
+        <member name="M:Web.Api.Filters.HangfireAuthorizationFilter.Authorize(Hangfire.Dashboard.DashboardContext)">
+            <summary>
+            Authorizes access to the Hangfire dashboard based on the configured username and password.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Middleware.ApiKeyMiddleware">
+            <summary>
+            Middleware that enforces API key authentication for incoming requests, with configurable
+            whitelist paths for public endpoints such as Swagger, health checks, and documentation URLs.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Middleware.ApiKeyMiddleware.#ctor(Microsoft.AspNetCore.Http.RequestDelegate,Microsoft.Extensions.Options.IOptions{SharedKernel.Helper.AppSettings},Microsoft.Extensions.Logging.ILogger{Web.Api.Middleware.ApiKeyMiddleware})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Web.Api.Middleware.ApiKeyMiddleware"/> class.
+            </summary>
+            <param name="next">The next middleware in the pipeline.</param>
+            <param name="appSettings">Bound application settings containing API key configuration.</param>
+            <param name="logger">Logger instance for diagnostics.</param>
+        </member>
+        <member name="M:Web.Api.Middleware.ApiKeyMiddleware.InvokeAsync(Microsoft.AspNetCore.Http.HttpContext,Application.Abstractions.Authentication.IAuthService)">
+            <summary>
+            Validates the incoming request against API key requirements unless the path is whitelisted.
+            </summary>
+            <param name="context">The current HTTP context.</param>
+            <param name="authService">Service for validating API client keys (injected per-request).</param>
+        </member>
+        <member name="T:Web.Api.Middleware.MiddlewareExtensions">
+            <summary>
+            Extension methods for configuring middleware in the application pipeline.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Middleware.MiddlewareExtensions.UseRequestResponseLogging(Microsoft.AspNetCore.Builder.IApplicationBuilder)">
+            <summary>
+            Adds request/response logging middleware to the pipeline.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Middleware.MiddlewareExtensions.UseRequestTiming(Microsoft.AspNetCore.Builder.IApplicationBuilder)">
+            <summary>
+            Adds request timing middleware to the pipeline.
+            </summary>
+        </member>
+        <member name="M:Web.Api.Middleware.MiddlewareExtensions.UseHangfireDashboardIfEnabled(Microsoft.AspNetCore.Builder.IApplicationBuilder)">
+            <summary>
+            Configures Hangfire dashboard if enabled in application settings.
+            Must be called before API key middleware to allow dashboard access.
+            </summary>
+        </member>
+        <member name="T:Web.Api.Middleware.RequestResponseLoggingMiddleware">
+            <summary>
+            Middleware to log detailed information about incoming HTTP requests and outgoing HTTP responses. It captures the request method, URL, headers, and body (with a configurable size limit) for incoming requests, as well as the response status code, headers, and body for outgoing responses. The middleware also tracks the time taken to process each request and logs this information using Serilog. Additionally, it integrates with Application Insights to track request telemetry and exceptions, providing comprehensive monitoring and diagnostics for the application.
+            The middleware ensures that sensitive information in headers is redacted and that large request/response bodies are truncated in the logs to prevent performance issues and excessive log sizes. It also uses correlation IDs to link request and response logs together, making it easier to trace the flow of requests through the system.    
+            </summary>
+        </member>
+        <member name="M:Web.Api.Middleware.RequestResponseLoggingMiddleware.#ctor(Microsoft.AspNetCore.Http.RequestDelegate,Serilog.ILogger,Microsoft.ApplicationInsights.TelemetryClient)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Web.Api.Middleware.RequestResponseLoggingMiddleware"/> class with the specified dependencies. The constructor takes a RequestDelegate for the next middleware in the pipeline, a Serilog logger for logging request and response information, and an Application Insights TelemetryClient for tracking request telemetry and exceptions. It also initializes a RecyclableMemoryStreamManager to efficiently manage memory streams used for capturing request and response bodies.
+            </summary>
+            <param name="next">The next middleware in the pipeline.</param>
+            <param name="logger">The Serilog logger instance.</param>
+            <param name="telemetryClient">The Application Insights telemetry client.</param>
+        </member>
+        <member name="M:Web.Api.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(Microsoft.AspNetCore.Http.HttpContext)">
+            <summary>
+            Invokes the middleware to log request and response information for the given HTTP context.
+            </summary>
+            <param name="context">The HTTP context.</param>
+            <returns>A task that represents the completion of request processing.</returns>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>
