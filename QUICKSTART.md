@@ -88,22 +88,7 @@ dotnet test
 
 ## Example Endpoints
 
-### Create a Todo (Requires Auth)
-```bash
-curl -X POST http://localhost:5000/api/v1/todos/create \
-  -H "Content-Type: application/json" \
-  -H "Authorization: Bearer YOUR_JWT_TOKEN" \
-  -d '{
-    "title": "Learn Clean Architecture",
-    "description": "Understanding CQRS and DDD patterns"
-  }'
-```
 
-### Get Todos
-```bash
-curl http://localhost:5000/api/v1/todos \
-  -H "Authorization: Bearer YOUR_JWT_TOKEN"
-```
 
 ### Register a User
 ```bash
